@@ -1,0 +1,13 @@
+{
+  "zookeep-project-guid": "8112db7a-2ee4-49b7-aa3f-c0e3cb1b99e5",
+  "name": "Red Dunes",
+  "repo-type": "python-2026-03",
+  "license": "CC0-1.0",
+  "repository": {
+    "name": "red-dunes",
+    "visibility": "public"
+  },
+  "python-package": {
+    "name": "reddunes"
+  }
+}
